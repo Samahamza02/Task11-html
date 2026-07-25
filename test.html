@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Form Example</title>
+</head>
+<body>
+    <h1>HTML Form Example</h1>
+
+ <p>this is an example of an <del>HTML4</del> <u>HTML5</u>from conatingn  <bdi>يحتوي</bdi> <mark>input</mark>  controls :</p>
+
+<form >
+    <fieldset>
+        <legend>Ueser Information</legend>
+        <label for="username">username:</label>
+        <input type="text" id="username" name="username"> <br>
+        <br>
+        <label for="email">email:</label>
+        <input type="text" id="email" name="email"> <br>
+        <br>
+        <label for="pass">pass:</label>
+        <input type="text" id="pass" name="pass"><br>
+        <br>
+
+    </fieldset>
+    <br>
+    <fieldset>
+         <legend>contact Information</legend>
+         <label for="phone">phone:</label>
+         <input type="tel" id="phone" name="phone"> <br>
+         <br>
+        <label for="message">message</label><br>
+        <textarea id="message" rows="4" cols="40"></textarea>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Subscription</legend>
+        <label>subscribe to newsletter:
+          <input type="checkbox" name="newsletter1"></label><br>
+        <label>subscribe to newsletter:
+            <input type="checkbox" name="newsletter2"></label><br>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Preferred Language</legend>
+        <label for="Language">select your Preferred Language:</label>
+        <select id="Language">
+            <option>English</option>
+            <option>Spanish</option>
+            <option>French</option>
+            <option>German</option>
+        </select>
+    </fieldset>
+
+    <fieldset>
+        <legend>Feedback</legend>
+        <label for="rating">Rate our service:</label>
+        <input type="range" id="rating" min="0" max="100" value="50"> <br>
+    </fieldset>
+   <input type="submit" value="submit">
+   <input type="reset" value="Reset">
+
+
+</form>
+
+</body>
+</html>
